@@ -1,0 +1,14 @@
+C:\Users\lab_services_student\source\repos\ClassPool\bin\Debug\net10.0\ClassPool.exe
+C:\Users\lab_services_student\source\repos\ClassPool\bin\Debug\net10.0\ClassPool.deps.json
+C:\Users\lab_services_student\source\repos\ClassPool\bin\Debug\net10.0\ClassPool.runtimeconfig.json
+C:\Users\lab_services_student\source\repos\ClassPool\bin\Debug\net10.0\ClassPool.dll
+C:\Users\lab_services_student\source\repos\ClassPool\bin\Debug\net10.0\ClassPool.pdb
+C:\Users\lab_services_student\source\repos\ClassPool\obj\Debug\net10.0\ClassPool.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\source\repos\ClassPool\obj\Debug\net10.0\ClassPool.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\source\repos\ClassPool\obj\Debug\net10.0\ClassPool.AssemblyInfo.cs
+C:\Users\lab_services_student\source\repos\ClassPool\obj\Debug\net10.0\ClassPool.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\source\repos\ClassPool\obj\Debug\net10.0\ClassPool.dll
+C:\Users\lab_services_student\source\repos\ClassPool\obj\Debug\net10.0\refint\ClassPool.dll
+C:\Users\lab_services_student\source\repos\ClassPool\obj\Debug\net10.0\ClassPool.pdb
+C:\Users\lab_services_student\source\repos\ClassPool\obj\Debug\net10.0\ClassPool.genruntimeconfig.cache
+C:\Users\lab_services_student\source\repos\ClassPool\obj\Debug\net10.0\ref\ClassPool.dll
